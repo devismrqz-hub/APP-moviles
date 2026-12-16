@@ -1,0 +1,14 @@
+<resources>
+    <color name="background">#101016</color>
+    <color name="field_surface">#1C1B24</color>
+    <color name="hero_surface">#20192D</color>
+    <color name="outline">#534B60</color>
+    <color name="text_primary">#F8F5FB</color>
+    <color name="text_secondary">#C3BCCC</color>
+    <color name="lavender">#D9BEFF</color>
+    <color name="citrus">#FBE477</color>
+    <color name="peach">#FFAE96</color>
+    <color name="ink">#21182B</color>
+    <color name="error">#FFB5BB</color>
+    <color name="google_text">#1F1F1F</color>
+</resources>

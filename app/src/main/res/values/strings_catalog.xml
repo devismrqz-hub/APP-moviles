@@ -1,0 +1,32 @@
+<resources xmlns:tools="http://schemas.android.com/tools" tools:locale="es">
+    <string name="catalog_title">Explora ofertas</string>
+    <string name="catalog_description">Videojuegos y accesorios</string>
+    <string name="catalog_demo">Tiendas, direcciones y precios de demostración</string>
+    <string name="web_stores">Tiendas web</string>
+    <string name="local_stores">Locales en Juliaca</string>
+    <string name="offer_prices">Antes S/ %1$s · Ahora S/ %2$s</string>
+
+    <string name="checkpoint_name">Checkpoint Digital</string>
+    <string name="checkpoint_description">Juegos digitales de aventura e independientes.</string>
+    <string name="checkpoint_address">https://checkpoint-digital.example</string>
+    <string name="checkpoint_offer_one">Neón orbital · juego para PC</string>
+    <string name="checkpoint_offer_two">Isla perdida · juego para PC</string>
+
+    <string name="bits_name">Bits y Mandos</string>
+    <string name="bits_description">Mandos y periféricos para consola y PC.</string>
+    <string name="bits_address">https://bits-y-mandos.example</string>
+    <string name="bits_offer_one">Mando inalámbrico para PC</string>
+    <string name="bits_offer_two">Audífonos con micrófono</string>
+
+    <string name="andino_name">Nivel Andino</string>
+    <string name="andino_description">Accesorios para armar y mejorar tu espacio de juego.</string>
+    <string name="andino_address">Centro de Juliaca · dirección de ejemplo</string>
+    <string name="andino_offer_one">Teclado mecánico compacto</string>
+    <string name="andino_offer_two">Mouse con seis botones</string>
+
+    <string name="pixel_name">Puesto Pixel</string>
+    <string name="pixel_description">Juegos físicos y accesorios para consola.</string>
+    <string name="pixel_address">Zona del mercado San José, Juliaca · dirección de ejemplo</string>
+    <string name="pixel_offer_one">Rally Andino · juego de carreras</string>
+    <string name="pixel_offer_two">Estuche para consola portátil</string>
+</resources>

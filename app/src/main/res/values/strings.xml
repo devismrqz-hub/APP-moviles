@@ -1,0 +1,37 @@
+<resources xmlns:tools="http://schemas.android.com/tools" tools:locale="es">
+    <string name="app_name">PIX-fertas</string>
+    <string name="brand_line_one">PIX-</string>
+    <string name="brand_line_two">fertas</string>
+    <string name="login_title">Inicia sesión</string>
+    <string name="login_description">Accede a tu cuenta de PIX-fertas.</string>
+    <string name="register_title">Crea tu cuenta</string>
+    <string name="register_description">Elige una contraseña de al menos 6 caracteres.</string>
+    <string name="reset_title">Recupera tu acceso</string>
+    <string name="reset_description">Ingresa tu correo para recibir un enlace de recuperación.</string>
+    <string name="email">Correo electrónico</string>
+    <string name="password">Contraseña</string>
+    <string name="login_action">Entrar</string>
+    <string name="google_action">Iniciar sesión con Google</string>
+    <string name="register_action">Crear cuenta</string>
+    <string name="reset_action">Enviar enlace</string>
+    <string name="logout_action">Cerrar sesión</string>
+    <string name="forgot_password">¿Olvidaste tu contraseña?</string>
+    <string name="back_to_login">Volver al inicio de sesión</string>
+    <string name="login_divider">o con el correo</string>
+    <string name="working">Procesando…</string>
+    <string name="firebase_unavailable">Firebase aún no está configurado en esta instalación.</string>
+    <string name="google_unavailable">Google aún no está configurado. Actualiza el archivo de Firebase y vuelve a compilar.</string>
+    <string name="invalid_email">Ingresa un correo válido.</string>
+    <string name="missing_password">Ingresa tu contraseña.</string>
+    <string name="short_password">Usa por lo menos 6 caracteres.</string>
+    <string name="password_policy">Elige una contraseña que cumpla los requisitos de la cuenta.</string>
+    <string name="invalid_login">Revisa tu correo y contraseña e inténtalo otra vez.</string>
+    <string name="register_failed">No pudimos crear la cuenta. Si ya tienes una, inicia sesión o recupera tu contraseña.</string>
+    <string name="reset_sent">Si hay una cuenta con ese correo, recibirás un enlace. Revisa también la carpeta de spam.</string>
+    <string name="network_error">Revisa tu conexión e inténtalo de nuevo.</string>
+    <string name="too_many_requests">Hubo demasiados intentos. Espera un momento y vuelve a intentarlo.</string>
+    <string name="provider_disabled">Este método todavía debe habilitarse en Firebase Authentication.</string>
+    <string name="google_no_account">No se pudo obtener una cuenta de Google. Revisa Google Play Services y vuelve a intentarlo.</string>
+    <string name="google_error">No pudimos completar el acceso con Google. Inténtalo de nuevo.</string>
+    <string name="auth_error">No pudimos completar la solicitud. Inténtalo de nuevo.</string>
+</resources>
